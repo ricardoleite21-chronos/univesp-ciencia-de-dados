@@ -8,7 +8,7 @@
 
 | Código | Disciplina | Carga horária |
 | --- | --- | --- |
-| COM100 | [Pensamento Computacional](<./1° Bimestre/COM100 — Pensamento Computacional.md>) | 80h |
+| COM100 | [Pensamento Computacional](<./1° Bimestre/COM100 — Pensamento Computacional.md>)| 80h |
 | LET110 | [Leitura e Produção de Textos](<./1° Bimestre/LET110 — Leitura e Produção de Textos.md>) | 80h |
 | SOC100 | [Ética, Cidadania e Sociedade](<./1° Bimestre/SOC100 — Ética, Cidadania e Sociedade.md>) | 80h |
 | Matemática Básica | 80 h |

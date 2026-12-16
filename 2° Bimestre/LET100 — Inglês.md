@@ -1,7 +1,13 @@
 
 # LET100 — Inglês | UNIVESP
 
-## 1. Informações acadêmicas
+![Instituição](https://img.shields.io/badge/Instituição-UNIVESP-red)
+![Carga Horária](https://img.shields.io/badge/Carga%20Horária-80h-blue)
+![Área](https://img.shields.io/badge/Área-Linguagens-green)
+![English](https://img.shields.io/badge/English-Academic%20%26%20Professional-orange)
+![Skills](https://img.shields.io/badge/Skills-Reading%20%26%20Communication-3776AB)
+
+## 1. Informações acadêmicas# LET100 — Inglês | UNIVESP
 
 | Informação | Descrição |
 |---|---|

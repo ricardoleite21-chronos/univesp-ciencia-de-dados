@@ -1,0 +1,89 @@
+{
+  "pipeline": "Lakehouse comercial",
+  "tasks": [
+    {
+      "id": "extract_customers",
+      "name": "Extrair clientes",
+      "owner": "Ingestão",
+      "duration_minutes": 12,
+      "dependencies": []
+    },
+    {
+      "id": "extract_orders",
+      "name": "Extrair pedidos",
+      "owner": "Ingestão",
+      "duration_minutes": 20,
+      "dependencies": []
+    },
+    {
+      "id": "validate_customers",
+      "name": "Validar clientes",
+      "owner": "Qualidade",
+      "duration_minutes": 8,
+      "dependencies": ["extract_customers"]
+    },
+    {
+      "id": "validate_orders",
+      "name": "Validar pedidos",
+      "owner": "Qualidade",
+      "duration_minutes": 10,
+      "dependencies": ["extract_orders"]
+    },
+    {
+      "id": "dim_customers",
+      "name": "Dimensão clientes",
+      "owner": "Engenharia",
+      "duration_minutes": 15,
+      "dependencies": ["validate_customers"]
+    },
+    {
+      "id": "fact_orders",
+      "name": "Fato pedidos",
+      "owner": "Engenharia",
+      "duration_minutes": 25,
+      "dependencies": ["validate_orders", "dim_customers"]
+    },
+    {
+      "id": "sales_metrics",
+      "name": "Indicadores de vendas",
+      "owner": "Analytics",
+      "duration_minutes": 12,
+      "dependencies": ["fact_orders"]
+    },
+    {
+      "id": "customer_features",
+      "name": "Atributos de clientes",
+      "owner": "Ciência de Dados",
+      "duration_minutes": 18,
+      "dependencies": ["dim_customers", "fact_orders"]
+    },
+    {
+      "id": "dashboard",
+      "name": "Dashboard executivo",
+      "owner": "BI",
+      "duration_minutes": 6,
+      "dependencies": ["sales_metrics"]
+    },
+    {
+      "id": "publish_ml_dataset",
+      "name": "Publicar dataset de ML",
+      "owner": "Ciência de Dados",
+      "duration_minutes": 9,
+      "dependencies": ["customer_features"]
+    },
+    {
+      "id": "audit_orders",
+      "name": "Auditar origem",
+      "owner": "Qualidade",
+      "duration_minutes": 5,
+      "dependencies": ["extract_orders"]
+    },
+    {
+      "id": "archive_logs",
+      "name": "Arquivar logs",
+      "owner": "Operações",
+      "duration_minutes": 4,
+      "dependencies": []
+    }
+  ]
+}

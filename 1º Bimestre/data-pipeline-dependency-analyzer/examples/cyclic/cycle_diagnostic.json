@@ -1,0 +1,12 @@
+{
+  "pipeline": "Exemplo de dependência circular",
+  "task_count": 3,
+  "dependency_count": 3,
+  "selected": "task_a",
+  "cycle": [
+    "task_a",
+    "task_b",
+    "task_a"
+  ],
+  "status": "invalid_cycle"
+}

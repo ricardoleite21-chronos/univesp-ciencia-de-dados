@@ -1,0 +1,13 @@
+task_id,name,owner,duration_minutes,relation,recovery_batch
+archive_logs,Arquivar logs,Operações,4.0,unrelated,
+audit_orders,Auditar origem,Qualidade,5.0,unrelated,
+customer_features,Atributos de clientes,Ciência de Dados,18.0,downstream,3
+dashboard,Dashboard executivo,BI,6.0,downstream,4
+dim_customers,Dimensão clientes,Engenharia,15.0,selected,1
+extract_customers,Extrair clientes,Ingestão,12.0,upstream,
+extract_orders,Extrair pedidos,Ingestão,20.0,unrelated,
+fact_orders,Fato pedidos,Engenharia,25.0,downstream,2
+publish_ml_dataset,Publicar dataset de ML,Ciência de Dados,9.0,downstream,4
+sales_metrics,Indicadores de vendas,Analytics,12.0,downstream,3
+validate_customers,Validar clientes,Qualidade,8.0,upstream,
+validate_orders,Validar pedidos,Qualidade,10.0,unrelated,

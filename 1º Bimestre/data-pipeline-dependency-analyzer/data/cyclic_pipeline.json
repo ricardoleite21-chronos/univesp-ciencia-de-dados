@@ -1,0 +1,23 @@
+{
+  "pipeline": "Exemplo de dependência circular",
+  "tasks": [
+    {
+      "id": "source",
+      "name": "Extrair",
+      "duration_minutes": 5,
+      "dependencies": []
+    },
+    {
+      "id": "task_a",
+      "name": "Transformação A",
+      "duration_minutes": 10,
+      "dependencies": ["source", "task_b"]
+    },
+    {
+      "id": "task_b",
+      "name": "Transformação B",
+      "duration_minutes": 10,
+      "dependencies": ["task_a"]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "pipeline": "Lakehouse comercial",
+  "task_count": 12,
+  "dependency_count": 11,
+  "selected": "dim_customers",
+  "cycle": [],
+  "status": "valid_dag",
+  "impact": {
+    "selected": "dim_customers",
+    "direct_predecessors": [
+      "validate_customers"
+    ],
+    "direct_successors": [
+      "customer_features",
+      "fact_orders"
+    ],
+    "upstream": [
+      "extract_customers",
+      "validate_customers"
+    ],
+    "downstream": [
+      "customer_features",
+      "dashboard",
+      "fact_orders",
+      "publish_ml_dataset",
+      "sales_metrics"
+    ],
+    "unaffected": [
+      "archive_logs",
+      "audit_orders",
+      "extract_customers",
+      "extract_orders",
+      "validate_customers",
+      "validate_orders"
+    ],
+    "recovery_batches": [
+      [
+        "dim_customers"
+      ],
+      [
+        "fact_orders"
+      ],
+      [
+        "customer_features",
+        "sales_metrics"
+      ],
+      [
+        "dashboard",
+        "publish_ml_dataset"
+      ]
+    ],
+    "external_prerequisites": [
+      "validate_customers",
+      "validate_orders"
+    ]
+  },
+  "impact_percent": 41.67,
+  "critical_path": {
+    "tasks": [
+      "extract_customers",
+      "validate_customers",
+      "dim_customers",
+      "fact_orders",
+      "customer_features",
+      "publish_ml_dataset"
+    ],
+    "duration_minutes": 87.0
+  },
+  "execution_batches": [
+    [
+      "archive_logs",
+      "extract_customers",
+      "extract_orders"
+    ],
+    [
+      "audit_orders",
+      "validate_customers",
+      "validate_orders"
+    ],
+    [
+      "dim_customers"
+    ],
+    [
+      "fact_orders"
+    ],
+    [
+      "customer_features",
+      "sales_metrics"
+    ],
+    [
+      "dashboard",
+      "publish_ml_dataset"
+    ]
+  ]
+}

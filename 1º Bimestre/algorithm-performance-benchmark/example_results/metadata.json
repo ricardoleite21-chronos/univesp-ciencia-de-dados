@@ -1,0 +1,16 @@
+{
+  "python": "3.12.16",
+  "implementation": "CPython",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "processor": "Não informado",
+  "sizes": [
+    100,
+    500,
+    1000
+  ],
+  "repetitions": 7,
+  "search_calls": 1000,
+  "seed": 42,
+  "timing_unit": "microseconds_per_call",
+  "memory_unit": "kibibytes"
+}

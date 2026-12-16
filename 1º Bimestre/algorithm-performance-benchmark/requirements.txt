@@ -1,0 +1,2 @@
+# Apenas para gerar gráficos. O benchmark e os testes usam a biblioteca padrão.
+matplotlib>=3.8,<4

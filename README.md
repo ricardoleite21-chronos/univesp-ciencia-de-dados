@@ -4,7 +4,7 @@
 
 | Disciplina | Carga horária |
 |---|---:|
-| Pensamento Computacional | 80 h |
+| Pensamento Computacional | 80 h |[Pensamento Computacional](<./1° Bimestre/COM100 — Pensamento Computacional.md>)
 | Leitura e Produção de Textos | 80 h |
 | Ética, Cidadania e Sociedade | 40 h |
 | Matemática Básica | 80 h |

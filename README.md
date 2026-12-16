@@ -2,8 +2,8 @@
 
 ## 1º semestre
 
-| Disciplina | Carga horária |
-|---|---:|
+|Código | Disciplina | Carga horária |
+
 ## 1° Bimestre
 
 | Código | Disciplina | Carga horária |

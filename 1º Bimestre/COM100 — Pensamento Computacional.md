@@ -323,7 +323,7 @@ Consolidação dos conhecimentos desenvolvidos durante a disciplina, retomando o
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
-| Algorithm Performance Benchmark | Comparação de desempenho de algoritmos de busca e ordenação | Python, NumPy, Pandas |
+| Algorithm Performance Benchmark | Comparação de desempenho de algoritmos de busca e ordenação | Python, NumPy, Pandas |[Algorithm Performance Benchmark](https://github.com/ricardoleite21-chronos/algorithm-performance-benchmark)
 | Data Pipeline Dependency Analyzer | Análise de dependências e impactos em pipelines de dados | Python, NetworkX, Streamlit |
 | Intelligent Job Scheduler | Simulação de estratégias de escalonamento de tarefas | Python, SimPy |
 | Mini Search Engine | Indexação, recuperação e ranqueamento de documentos | Python, BeautifulSoup, PageRank |

@@ -1,0 +1,6 @@
+policy,job_count,workers,makespan_minutes,mean_wait_minutes,max_wait_minutes,mean_turnaround_minutes,utilization_pct,throughput_per_hour,jobs_with_deadline,missed_deadlines,sla_pct,mean_tardiness_minutes
+FCFS,12,2,119,45.5,81,65,98.31932773109244,6.050420168067227,10,7,30.0,18.8
+SPT,12,2,128,18.75,78,38.25,91.40625,5.625,10,2,80.0,2.4
+PRIORITY,12,2,140,25.75,90,45.25,83.57142857142857,5.142857142857143,10,0,100.0,0
+EDD,12,2,134,24,84,43.5,87.31343283582089,5.373134328358209,10,0,100.0,0
+LPT,12,2,117,61.666666666666664,103,81.16666666666667,100.0,6.153846153846154,10,8,20.0,43.1

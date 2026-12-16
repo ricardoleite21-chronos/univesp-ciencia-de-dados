@@ -1,0 +1,10 @@
+{
+  "workload": "Lote simultâneo sem prazos",
+  "jobs": [
+    {"id": "A", "name": "Processamento longo", "arrival_minute": 0, "duration_minutes": 30, "priority": 3},
+    {"id": "B", "name": "Validação breve", "arrival_minute": 0, "duration_minutes": 5, "priority": 1},
+    {"id": "C", "name": "Agregação", "arrival_minute": 0, "duration_minutes": 20, "priority": 2},
+    {"id": "D", "name": "Publicação", "arrival_minute": 0, "duration_minutes": 8, "priority": 2},
+    {"id": "E", "name": "Limpeza", "arrival_minute": 0, "duration_minutes": 2, "priority": 5}
+  ]
+}

@@ -1,0 +1,6 @@
+policy,job_id,name,worker,arrival_minute,duration_minutes,priority,deadline_minute,start_minute,end_minute,waiting_minutes,turnaround_minutes,tardiness_minutes,deadline_status
+LPT,A,Processamento longo,1,0,30,3,,0,30,0,30,,no_deadline
+LPT,C,Agregação,1,0,20,2,,30,50,30,50,,no_deadline
+LPT,D,Publicação,1,0,8,2,,50,58,50,58,,no_deadline
+LPT,B,Validação breve,1,0,5,1,,58,63,58,63,,no_deadline
+LPT,E,Limpeza,1,0,2,5,,63,65,63,65,,no_deadline

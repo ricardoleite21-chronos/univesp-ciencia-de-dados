@@ -1,0 +1,13 @@
+policy,job_id,name,worker,arrival_minute,duration_minutes,priority,deadline_minute,start_minute,end_minute,waiting_minutes,turnaround_minutes,tardiness_minutes,deadline_status
+LPT,06_archive,Arquivamento,1,0,50,5,,0,50,0,50,,no_deadline
+LPT,01_ingest_sales,Ingestão de vendas,2,0,45,3,100,0,45,0,45,0,met
+LPT,02_ingest_customers,Ingestão de clientes,2,0,30,2,60,45,75,45,75,15,missed
+LPT,09_features,Atributos de ML,1,20,28,4,120,50,78,30,58,0,met
+LPT,10_snapshot,Snapshot analítico,2,20,18,3,90,75,93,55,73,3,missed
+LPT,04_dimensions,Atualização de dimensões,1,0,15,2,50,78,93,78,93,43,missed
+LPT,05_metrics,Indicadores comerciais,1,0,12,1,35,93,105,93,105,70,missed
+LPT,08_audit,Auditoria operacional,2,15,10,3,60,93,103,78,88,43,missed
+LPT,03_quality,Validação de dados,2,0,8,1,20,103,111,103,111,91,missed
+LPT,12_logs,Consolidação de logs,1,35,7,4,,105,112,70,77,,no_deadline
+LPT,07_alerts,Carga de alertas,2,10,6,1,28,111,117,101,107,89,missed
+LPT,11_dashboard,Atualização de painel,1,25,5,1,40,112,117,87,92,77,missed

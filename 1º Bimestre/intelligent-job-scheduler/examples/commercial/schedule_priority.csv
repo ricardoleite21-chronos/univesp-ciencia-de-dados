@@ -1,0 +1,13 @@
+policy,job_id,name,worker,arrival_minute,duration_minutes,priority,deadline_minute,start_minute,end_minute,waiting_minutes,turnaround_minutes,tardiness_minutes,deadline_status
+PRIORITY,03_quality,Validação de dados,1,0,8,1,20,0,8,0,8,0,met
+PRIORITY,05_metrics,Indicadores comerciais,2,0,12,1,35,0,12,0,12,0,met
+PRIORITY,02_ingest_customers,Ingestão de clientes,1,0,30,2,60,8,38,8,38,0,met
+PRIORITY,07_alerts,Carga de alertas,2,10,6,1,28,12,18,2,8,0,met
+PRIORITY,04_dimensions,Atualização de dimensões,2,0,15,2,50,18,33,18,33,0,met
+PRIORITY,11_dashboard,Atualização de painel,2,25,5,1,40,33,38,8,13,0,met
+PRIORITY,01_ingest_sales,Ingestão de vendas,1,0,45,3,100,38,83,38,83,0,met
+PRIORITY,08_audit,Auditoria operacional,2,15,10,3,60,38,48,23,33,0,met
+PRIORITY,10_snapshot,Snapshot analítico,2,20,18,3,90,48,66,28,46,0,met
+PRIORITY,09_features,Atributos de ML,2,20,28,4,120,66,94,46,74,0,met
+PRIORITY,12_logs,Consolidação de logs,1,35,7,4,,83,90,48,55,,no_deadline
+PRIORITY,06_archive,Arquivamento,1,0,50,5,,90,140,90,140,,no_deadline

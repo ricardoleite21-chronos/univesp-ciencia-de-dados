@@ -1,0 +1,13 @@
+policy,job_id,name,worker,arrival_minute,duration_minutes,priority,deadline_minute,start_minute,end_minute,waiting_minutes,turnaround_minutes,tardiness_minutes,deadline_status
+FCFS,01_ingest_sales,Ingestão de vendas,1,0,45,3,100,0,45,0,45,0,met
+FCFS,02_ingest_customers,Ingestão de clientes,2,0,30,2,60,0,30,0,30,0,met
+FCFS,03_quality,Validação de dados,2,0,8,1,20,30,38,30,38,18,missed
+FCFS,04_dimensions,Atualização de dimensões,2,0,15,2,50,38,53,38,53,3,missed
+FCFS,05_metrics,Indicadores comerciais,1,0,12,1,35,45,57,45,57,22,missed
+FCFS,06_archive,Arquivamento,2,0,50,5,,53,103,53,103,,no_deadline
+FCFS,07_alerts,Carga de alertas,1,10,6,1,28,57,63,47,53,35,missed
+FCFS,08_audit,Auditoria operacional,1,15,10,3,60,63,73,48,58,13,missed
+FCFS,09_features,Atributos de ML,1,20,28,4,120,73,101,53,81,0,met
+FCFS,10_snapshot,Snapshot analítico,1,20,18,3,90,101,119,81,99,29,missed
+FCFS,11_dashboard,Atualização de painel,2,25,5,1,40,103,108,78,83,68,missed
+FCFS,12_logs,Consolidação de logs,2,35,7,4,,108,115,73,80,,no_deadline

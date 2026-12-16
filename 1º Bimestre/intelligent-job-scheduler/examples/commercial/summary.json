@@ -1,0 +1,86 @@
+{
+  "workload": "Janela de processamento comercial",
+  "recommendation": {
+    "policy": "EDD",
+    "requested_goal": "sla",
+    "effective_goal": "sla",
+    "explanation": "Menos prazos perdidos; desempate por atraso e espera médios."
+  },
+  "policies": [
+    {
+      "policy": "FCFS",
+      "job_count": 12,
+      "workers": 2,
+      "makespan_minutes": 119,
+      "mean_wait_minutes": 45.5,
+      "max_wait_minutes": 81,
+      "mean_turnaround_minutes": 65,
+      "utilization_pct": 98.31932773109244,
+      "throughput_per_hour": 6.050420168067227,
+      "jobs_with_deadline": 10,
+      "missed_deadlines": 7,
+      "sla_pct": 30.0,
+      "mean_tardiness_minutes": 18.8
+    },
+    {
+      "policy": "SPT",
+      "job_count": 12,
+      "workers": 2,
+      "makespan_minutes": 128,
+      "mean_wait_minutes": 18.75,
+      "max_wait_minutes": 78,
+      "mean_turnaround_minutes": 38.25,
+      "utilization_pct": 91.40625,
+      "throughput_per_hour": 5.625,
+      "jobs_with_deadline": 10,
+      "missed_deadlines": 2,
+      "sla_pct": 80.0,
+      "mean_tardiness_minutes": 2.4
+    },
+    {
+      "policy": "PRIORITY",
+      "job_count": 12,
+      "workers": 2,
+      "makespan_minutes": 140,
+      "mean_wait_minutes": 25.75,
+      "max_wait_minutes": 90,
+      "mean_turnaround_minutes": 45.25,
+      "utilization_pct": 83.57142857142857,
+      "throughput_per_hour": 5.142857142857143,
+      "jobs_with_deadline": 10,
+      "missed_deadlines": 0,
+      "sla_pct": 100.0,
+      "mean_tardiness_minutes": 0
+    },
+    {
+      "policy": "EDD",
+      "job_count": 12,
+      "workers": 2,
+      "makespan_minutes": 134,
+      "mean_wait_minutes": 24,
+      "max_wait_minutes": 84,
+      "mean_turnaround_minutes": 43.5,
+      "utilization_pct": 87.31343283582089,
+      "throughput_per_hour": 5.373134328358209,
+      "jobs_with_deadline": 10,
+      "missed_deadlines": 0,
+      "sla_pct": 100.0,
+      "mean_tardiness_minutes": 0
+    },
+    {
+      "policy": "LPT",
+      "job_count": 12,
+      "workers": 2,
+      "makespan_minutes": 117,
+      "mean_wait_minutes": 61.666666666666664,
+      "max_wait_minutes": 103,
+      "mean_turnaround_minutes": 81.16666666666667,
+      "utilization_pct": 100.0,
+      "throughput_per_hour": 6.153846153846154,
+      "jobs_with_deadline": 10,
+      "missed_deadlines": 8,
+      "sla_pct": 20.0,
+      "mean_tardiness_minutes": 43.1
+    }
+  ]
+}
